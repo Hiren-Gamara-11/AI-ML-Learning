@@ -76,11 +76,13 @@ This repository contains my notes, Jupyter notebooks, exercises, experiments, an
 ## Progress
 
 - [ ] Python
-- [ ] NumPy
-- [ ] Pandas
+- [x] Pandas
+- [x] NumPy
+- [x] SQL
 - [ ] Matplotlib
 - [ ] Statistics
 - [ ] Scikit-learn
 - [ ] Machine Learning
 - [ ] Deep Learning
 - [ ] Generative AI
+- [ ] Data-Ingestion
